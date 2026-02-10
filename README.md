@@ -1,4 +1,3 @@
-
 # 🐣 스티치 웹 서비스 (Stitchy Web Service)
 
 > **"Global Interview Pass"** - 1인 기업 대표님을 위한 AI 영어 면접 마스터 솔루션! 🚀
